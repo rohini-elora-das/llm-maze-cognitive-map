@@ -1,0 +1,9 @@
+# exact versions of the original run (Python 3.13)
+-r quick.txt
+torch==2.16.0
+transformers==5.27.1
+accelerate==1.16.0
+gguf==0.19.0
+safetensors==0.8.0
+tokenizers==0.23.3
+requests==2.34.2

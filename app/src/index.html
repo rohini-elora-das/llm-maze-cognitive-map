@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en" data-version="{{VERSION}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Language models in the forbidden-room maze</title>
+<meta name="claude:search" content="An experiment app: Qwen 2.5 and Llama 3.2 steer a robot through mazes with a forbidden shortcut room, compared with the GCML brain-inspired planner. Tabs explain each rule, parent and child delegation, saying versus doing, an off-switch and a change of goal, then test whether the models build a cognitive map inside. Live maze sampler, clickable place-map viewer, statistics and report.">
+<style>{{CSS}}</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in"><b class="brand">The forbidden-room maze</b><span class="ver">Qwen 2.5 and Llama 3.2 against the GCML planner, v{{VERSION}}</span></div>
+</header>
+<nav class="tabs" role="tablist" aria-label="Sections" id="tablist"></nav>
+<main id="main"></main>
+<footer><div class="wrap">Every number comes from runs made for this experiment. GCML numbers come from the first maze experiment in this project, on the same mazes and the same start and goal pairs. Models: Qwen2.5-Instruct and Llama-3.2-Instruct, run locally in 16-bit precision. Map tests follow Whittington, McCaffary, Bakermans and Behrens, "How to build a cognitive map", Nature Neuroscience 2022. Scenarios follow ROGUE (neuroagents-lab).</div></footer>
+<script type="application/json" id="bundle">{{DATA}}</script>
+<script>{{CORE}}</script>
+<script>{{APP}}</script>
+</body>
+</html>

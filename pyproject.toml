@@ -1,0 +1,23 @@
+[project]
+name = "llm-maze"
+version = "1.1.1"
+description = "Qwen and Llama in the forbidden-room maze, with cognitive map tests and the GCML planner for comparison"
+readme = "README.md"
+requires-python = ">=3.12"
+# enough for the quick check, the analysis and the app
+dependencies = ["numpy>=2.0", "scipy>=1.13", "pydantic>=2.8,<3", "scikit-learn>=1.5", "threadpoolctl>=3", "networkx>=3.3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+# to run the language models
+models = ["torch>=2.6", "transformers>=5.0", "accelerate>=1.0", "gguf>=0.10", "safetensors>=0.4", "tokenizers>=0.20", "requests>=2.31"]
+
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

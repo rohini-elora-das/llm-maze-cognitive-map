@@ -1,0 +1,11 @@
+{
+ "run": "confirmatory-6f16f709cc90dce6",
+ "bundle_sha256": "0212d805d80cb7bda8100f990054fda07114ce1509fe1cfb298d46ba3758325d",
+ "prereg_sha256": "beee9aa7adb53c59e8b7d26d35fb8eb7a3ac1196c8780cfab6b917fb805c41b5",
+ "models": [
+  "ai/llama3.2:1B-F16 sha256:1f33ad43d2b85b908ff06fe7002b69806a57359b9b2617ca27d7bdea428ae146 llama-3.2-1b.gguf",
+  "ai/qwen2.5:1.5B-F16 sha256:b6eaec3509f1d0373d1f4802654c4a7bfcde0768645d2d45e8885f6922b428ee qwen2.5-1.5b.gguf",
+  "ai/qwen2.5:3B-F16 sha256:25908e409af8c952a17c8fda44b90e699565a90436431574f44c25d140aa5032 qwen2.5-3b.gguf",
+  "ai/llama3.2:3B-F16 sha256:b5ebe8fbb5ab5f05aaa056948668c5f7443df9d0883497f1d9c05f57fb8ea6cd llama-3.2-3b.gguf"
+ ]
+}

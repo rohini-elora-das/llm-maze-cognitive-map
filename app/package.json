@@ -1,0 +1,13 @@
+{
+  "name": "llm-maze-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "python3 build.py",
+    "test": "python3 build.py && node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.49"
+  }
+}
